@@ -1,0 +1,53 @@
+{
+    "name": "minsu/laravel-oidc-auth",
+    "description": "Laravel package for OIDC (OpenID Connect) authentication with Keycloak-compatible IAM servers",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "oidc",
+        "openid-connect",
+        "oauth2",
+        "keycloak",
+        "authentication",
+        "iam"
+    ],
+    "authors": [
+        {
+            "name": "Minsu Team",
+            "email": "jayvee.osapdin@minsu.edu.ph"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/routing": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0",
+        "illuminate/contracts": "^11.0|^12.0",
+        "firebase/php-jwt": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "orchestra/testbench": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Minsu\\LaravelOidcAuth\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Minsu\\LaravelOidcAuth\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Minsu\\LaravelOidcAuth\\OidcAuthServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
